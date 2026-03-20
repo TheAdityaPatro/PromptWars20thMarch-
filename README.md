@@ -1,17 +1,17 @@
 # life-bridge-ai
 Prompt Wars 20th March @Google
-# LifeBridge AI 🚀
+# LifeBridge AI 
 
 A Gemini-powered Universal Intent Bridge that converts unstructured real-world inputs (voice, images, documents) into structured, verified, and actionable outputs for societal benefit.
 
 ---
 
-## 💡 Problem
+##  Problem
 Real-world data is messy and unstructured, while systems require clean, structured formats.
 
 ---
 
-## 🚀 Solution
+## Solution
 LifeBridge AI transforms multimodal inputs into:
 - Structured JSON outputs
 - Verified insights (confidence scoring)
@@ -20,20 +20,20 @@ LifeBridge AI transforms multimodal inputs into:
 
 ---
 
-## 🧠 Use Cases
+## Use Cases
 
-### 🚑 Emergency
+### Emergency
 - Accident image + voice → Dispatch JSON + Maps location
 
-### 🏥 Healthcare
+### Healthcare
 - Prescription + symptoms → Structured medical data + reminders
 
-### 🏙️ Civic
+### Civic
 - Pothole image → Maintenance ticket + geolocation
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 - Input Layer: Voice, Image, Text
 - AI Layer: Gemini API
 - Structuring Layer: JSON + validation
@@ -41,14 +41,14 @@ LifeBridge AI transforms multimodal inputs into:
 
 ---
 
-## ☁️ Google Services
+## Google Services
 - Gemini API
 - Firebase (Auth, Firestore, Storage, Functions)
 - Google Maps API
 
 ---
 
-## ⚠️ Edge Cases
+## Edge Cases
 - Ambiguity → Confidence score
 - Offline → Firebase sync
 - Privacy → PII masking
@@ -56,12 +56,12 @@ LifeBridge AI transforms multimodal inputs into:
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 - Gemini API
 - Firebase
 - Google Maps API
 
 ---
 
-## 🎯 Impact
+## Impact
 Bridges human intent and systems to enable real-time, actionable, and life-saving outcomes.
